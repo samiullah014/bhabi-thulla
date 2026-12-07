@@ -7,7 +7,8 @@
 
 <h2>What we collect</h2>
 <ul>
-<li><b>Account details.</b> If you play as a guest, we create an anonymous account ID. If you sign in with email, we store your email address and a protected (hashed) password. If you sign in with Google, we receive your name, email address and Google account ID from Google.</li>
+<li><b>Account details.</b> If you play as a guest, we create an anonymous account ID. If you sign in with email, we store your email address and a protected (hashed) password. If you sign in with Google, we receive your name, email address and Google account ID from Google. If you sign in with Apple, we receive an Apple account ID and the email address you choose to share (it may be a private relay address). If you sign in with Facebook, we receive your name, email address and Facebook account ID from Facebook.</li>
+<li><b>Facebook friends.</b> If you sign in with Facebook and allow it, Facebook shows us which of your Facebook friends also play Bhabhi Thulla and allowed the same. We use this only to add them to your in-game friends list. We store their Facebook account IDs for this purpose only. We never post to Facebook and never see friends who do not play.</li>
 <li><b>Game progress.</b> Your player name, avatar choice, level, coins, gems, unlocked items, settings and game statistics, so your progress is saved online.</li>
 <li><b>Friends rooms.</b> When you play online with friends, your player name, avatar and the cards you play are shared with the other players in that room while you play. Room messages are passed through Supabase Realtime and are not stored.</li>
 <li><b>Friends.</b> Each player gets a short Friend ID. When you add a friend, we store that you are friends. Your friends can see your player name, avatar, level, Friend ID and whether you are online now. When you invite a friend to a game, the invite (your name and the room code) is kept for a few minutes until it is delivered.</li>
@@ -30,10 +31,10 @@
 <p>To run the game: to sign you in, save and restore your progress, show the leaderboard, let you add friends and invite them, and show ads that keep the game free.</p>
 
 <h2>Where it is stored</h2>
-<p>Account and progress data are stored with our backend provider, Supabase. Google sign-in and ads are provided by Google. Each provider has its own privacy policy.</p>
+<p>Account and progress data are stored with our backend provider, Supabase. Google sign-in and ads are provided by Google, Apple sign-in by Apple, and Facebook sign-in by Meta. Each provider has its own privacy policy.</p>
 
 <h2>Deleting your data</h2>
-<p>You can delete your account at any time in the game: <b>Settings → ACCOUNT → DELETE ACCOUNT</b>. This permanently removes your account, your saved progress and your leaderboard entry. You can also email us to ask for deletion.</p>
+<p>You can delete your account at any time in the game: <b>Settings → ACCOUNT → DELETE ACCOUNT</b>. This permanently removes your account, your saved progress, your friends list (including Facebook friends data) and your leaderboard entry. You can also email us to ask for deletion. If you signed in with Facebook, you can also remove Bhabhi Thulla in Facebook under <b>Settings → Apps and Websites</b>; see <a href="delete-account.html">how to delete your data</a>.</p>
 
 <h2>Children</h2>
 <p>The game is not directed at children under 13, and we do not knowingly collect personal data from them. If you believe a child has given us data, contact us and we will delete it.</p>
